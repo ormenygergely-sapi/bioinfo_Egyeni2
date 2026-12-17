@@ -1,0 +1,7 @@
+Elvárt,Kapott,Teljesül
+A VL-GA (kiegyens.) jobb a véletlen keresésnél,leggyengébb VL-futás F = 0.9860 vs. legjobb véletlen F = 0.9760,Igen
+A klasszikus GA és a tankönyvi VL jobb a véletlen keresésnél,"F medián: GA 0.9600, VL 0.9380 vs. véletlen 0.9680",Nem
+A VL jobb a memória nélküli kontrollnál (tankönyvi változat),F medián: VL 0.9380 vs. kontroll 0.9420; p(Holm) = 1,Nem
+A VL jobb a kontrollnál (kiegyensúlyozott változat),F medián: 0.9960 vs. 0.9960; p(Holm) = 1,Nem
+A rekombináció nélküli VL-GA versenyképes a klasszikus GA-val,génszám medián: VL kiegyens. 2 vs. GA 20,Igen
+A kis génhalmaz a teszten is jól osztályoz (≥ 85%),teszt átlag: VL kiegyens. 0.880 (mind a 2000 gén: 0.971),Igen
